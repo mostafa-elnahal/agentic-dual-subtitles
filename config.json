@@ -1,0 +1,7 @@
+{
+    "video_quality": "720",
+    "translation_style": {
+        "de": { "color": "#ffffff" },
+        "en": { "color": "#00ff00" }
+    }
+}
